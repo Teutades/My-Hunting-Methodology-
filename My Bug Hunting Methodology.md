@@ -1,8 +1,8 @@
 ﻿
 ##########################  My Bug Hunting Methodology | wadgamer10  ###########################
 
-Twitter :-  https://twitter.com/wadgamer10
-LinkedIn :-https://www.linkedin.com/in/wadgamer10
+Twitter :-  https://twitter.com/wadgamaraldeen
+LinkedIn :-https://www.linkedin.com/in/wadgamaraldeen
 
 
 ## Recon :-
